@@ -214,7 +214,7 @@ jobs:
           cyclonedx-py environment --output-format JSON -o ../../sbom-backend.cdx.json
 
       - name: Generate frontend SBOM (CycloneDX via Syft)
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           path: src/frontend
           format: cyclonedx-json
